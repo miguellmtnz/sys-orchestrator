@@ -1,0 +1,6 @@
+services:
+  worker:
+    network_mode: "bridge"
+    dns:
+      - 1.1.1.1
+      - 9.9.9.9

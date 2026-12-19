@@ -1,0 +1,24 @@
+services:
+  worker:
+    build: .
+    container_name: sys-orchestrator-worker-1
+    init: true
+    network_mode: "none"
+    read_only: true
+    tmpfs:
+      - /tmp:size=512m
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 512
+    mem_limit: 4g
+    cpus: 2.0
+    environment:
+      - HOME=/tmp
+      - XDG_CACHE_HOME=/tmp
+    working_dir: /workspace
+    command: sleep infinity
+    volumes:
+      - ./evidencias:/evidencias:ro
+      - ./workspace:/workspace:rw

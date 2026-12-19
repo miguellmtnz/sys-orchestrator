@@ -1,0 +1,15 @@
+# Secretos y credenciales
+.env
+.env.*
+!.env.example
+
+# Entorno virtual y caché de Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Datos de trabajo, logs y evidencias
+workspace/
+evidencias/
+*.log
+logs/

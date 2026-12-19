@@ -1,0 +1,7 @@
+evidencias/
+workspace/
+logs/
+.env
+.env.*
+.venv/
+.git/
